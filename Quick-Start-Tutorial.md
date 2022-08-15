@@ -1,3 +1,4 @@
+### Viewmaster for automated cell annotation ###
 **1)**
 load greenleaf MPAL dataset into monocle3
 ```{r}
@@ -28,8 +29,8 @@ view<-viewmaster(ref_cds  = mpal, query_cds = hca, ref_celldata_col = "BioClassi
 plot_cells(view, color_cells_by = "smr_celltype", label_cell_groups = F)+scale_color_manual(values = sfc(11))
 ```
 ![](https://github.com/waltno/viewmaster/blob/main/blob/palantir_mpal_annotated.png)
-**Extra**
-logistic regression matrix, taken from [Sam Behjati ](https://www.science.org/doi/epdf/10.1126/science.aat1699)
+### scRNA Logistic regression matrix ###
+code wrapped from [Sam Behjati ](https://www.science.org/doi/epdf/10.1126/science.aat1699)
 ```{r}
 hca_seu<-monocle3_to_seurat(hca)
 mpal_seu<-monocle3_to_seurat(mpal, mon_rd = "UMAP")
