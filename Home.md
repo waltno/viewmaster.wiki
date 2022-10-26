@@ -11,7 +11,7 @@ if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocMana
 
 
 devtools::install_github("daqana/rcpparrayfire")
-devtools::install_github("waltno/viewmaster")
+devtools::install_github("waltno/viewmastR")
 
 ```
 
@@ -26,7 +26,7 @@ ml R/4.2.0-foss-2021b
 
 R
 ```
-3) Download rcpparrayfire and viewmaster (same as above)
+3) Download rcpparrayfire and viewmastR (same as above)
 ```
 
 if (!requireNamespace("devtools", quietly = TRUE)) install.packages("devtools")
@@ -35,7 +35,7 @@ if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocMana
 
 
 devtools::install_github("daqana/rcpparrayfire")
-devtools::install_github("furlan-lab/viewmaster")
+devtools::install_github("waltno/viewmastR")
 
 ```
 4) Loading viewmaster in **rstudio-server**:
@@ -44,5 +44,5 @@ devtools::install_github("furlan-lab/viewmaster")
 #version 11 cuda
 dyn.load('/app/software/ArrayFire/3.8.1/lib64/libaf.so.3')
 library(RcppArrayFire)
-library(viewmaster)
+library(viewmastR)
 ```
