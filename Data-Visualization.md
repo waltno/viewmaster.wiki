@@ -8,5 +8,5 @@ DimPlot(seurat, group.by = "cell_type")+scale_color_manual(values = pal_discrete
 ```
 DimPlot(seurat, group.by = "cell_type")+scale_color_manual(values = sfc(n=9, scramble = F))
 ```
-![](https://github.com/waltno/viewmaster/blob/main/blob/sfc_pal.png)
+![](https://github.com/waltno/viewmaster/blob/main/blob/sfc_pal2.png)
 
