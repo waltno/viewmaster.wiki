@@ -1,4 +1,4 @@
-# ViewmastR provides many helper functions to make analyzing single cell data easier
+## Making single cell analysis easier
 
 * humanize() : takes a mouse data set and converts the gene short names to human gene short names
 ```
