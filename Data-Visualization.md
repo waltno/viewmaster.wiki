@@ -6,7 +6,7 @@ DimPlot(seurat, group.by = "cell_type")+scale_color_manual(values = pal_discrete
 ![](https://github.com/waltno/viewmaster/blob/main/blob/fallDay_pal.png)
 * sfc() : returns beautiful rainbow colors that can be scrambled
 ```
-DimPlot(seurat, group.by = "cell_type")+scale_color_manual(values = sfc(n=9, scramble = F))
+DimPlot(seurat, group.by = "cell_type")+scale_color_manual(values = sfc(n=9, scramble = F))+theme_viewmastr()
 ```
 ![](https://github.com/waltno/viewmaster/blob/main/blob/sfc_pal2.png)
 
