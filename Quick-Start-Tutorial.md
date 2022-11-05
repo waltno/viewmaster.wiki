@@ -22,7 +22,7 @@ vg<-common_variant_genes(mpal, hca, top_n = 5000)
 ```
 ![](https://github.com/waltno/viewmaster/blob/main/blob/shared_variant_genes.png)
 **4)**
-Use softmax regression for viewmaster. We will use the Greenleaf lab's MPAL healthy bone marrow cell annotations and transfer them to Human Cell Atals of bone marrow
+Use softmax regression for viewmaster. We will use the Greenleaf lab's MPAL healthy bone marrow cell annotations and transfer them to Human Cell Atlas of bone marrow
 ```{r}
 view<-viewmaster(ref_cds  = mpal, query_cds = hca, ref_celldata_col = "BioClassification", selected_genes = vg, verbose=T, FUNC = "softmax_regression", tf_idf = F)
 
