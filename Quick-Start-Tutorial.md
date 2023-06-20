@@ -32,6 +32,10 @@ plot_cells(view, color_cells_by = "smr_celltype", label_cell_groups = F)+scale_c
 ### scRNA Logistic regression matrix ###
 code wrapped from [Sam Behjati ](https://www.science.org/doi/epdf/10.1126/science.aat1699)
 ```{r}
+library(viewmaster)
+library(doMC)
+library(glmnet)
+
 hca_seu<-monocle3_to_seurat(hca)
 mpal_seu<-monocle3_to_seurat(mpal, mon_rd = "UMAP")
 
